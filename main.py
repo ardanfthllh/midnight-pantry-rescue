@@ -1,4 +1,4 @@
-"""Midnight Pantry Rescue Recipe Cards - make.fun entry.
+"""Midnight Pantry Rescue Recipe Cards - a make.fun bounty entry.
 
 One recipe card for a real late-night dish built only from pantry
 and freezer staples: peanut-chilli noodles with frozen peas.
